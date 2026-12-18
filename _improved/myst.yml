@@ -1,0 +1,52 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+
+version: 1
+extends:
+  - meta-jdh.yml
+project:
+  id: 9053e9dd-75c4-47c4-b512-2bb8072d5604
+  open_access: true
+  plugins:
+    - plugins/fix-link-escapes.mjs
+    - plugins/hermeneutics.mjs
+    - plugins/hide-figure-code.mjs
+    - plugins/jdh-dialogue.mjs
+    - plugins/jdh-figures.mjs
+    - plugins/jdh-lists.mjs
+    - plugins/jdh-table.mjs
+    - plugins/narrative-code.mjs
+    - plugins/zenodo-doi-links.mjs
+  toc:
+    - file: article.md
+  numbering:
+    sound:
+      enabled: true
+      template: Sound %s
+    video:
+      enabled: true
+      template: Video %s
+  bibliography:
+    - references.bib
+    - export-data.bib
+  title: How Open is the Rijksmuseum? Web Archives, Documentation, and the Historical Record of Online Collections
+  keywords:
+    - web history
+    - web archives
+    - Internet Archive
+    - KB Web Collection
+    - Rijksmuseum
+    - openness
+    - source criticism
+    - historical record of web presence
+    - URL analysis
+  authors:
+    - name: Nadezhda  Povroznik
+      orcid: https://orcid.org/0000-0003-2044-8147
+      affiliations:
+        - Technical University of Darmstadt
+  github: https://github.com/salaun-marion/5dfgdpiURy8S
+  social:
+    url: https://journalofdigitalhistory.org/en/article/5dfgdpiURy8S
+  license: CC-BY-4.0
+site:
+  template: book-theme
